@@ -1,6 +1,5 @@
 - Modern **C++** and **Python**, systems programming, and numerical simulation
 - Interested in memory management, performance, and computational mathematics
-- Comfortable learning new tools when the problem demands it
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
